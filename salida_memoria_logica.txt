@@ -1,0 +1,12 @@
+PID: 23169
+
+Segmento .text  (código):        0x58dcbdbf7209
+Segmento .data  (global_init):   0x58dcbdbfa058
+Segmento .bss   (global_uninit): 0x58dcbdbfa064
+Segmento .data  (estático):      0x58dcbdbfa05c
+Heap (malloc):                   0x58dce69a5010
+Stack (local_main):              0x7ffed8d1a404
+Mmap (memoria anónima):          0x76c50644b000
+
+Llamando a funcion_local()...
+  [funcion_local] variable local: 0x7ffed8d1a3e4

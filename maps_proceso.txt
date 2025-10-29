@@ -1,0 +1,24 @@
+57b4ba59b000-57b4ba59c000 r--p 00000000 103:06 4505706                   /home/zatra/school/sistemas/laboratorio/EjercicioLaboratorio28Octubre/temp_memoria
+57b4ba59c000-57b4ba59d000 r-xp 00001000 103:06 4505706                   /home/zatra/school/sistemas/laboratorio/EjercicioLaboratorio28Octubre/temp_memoria
+57b4ba59d000-57b4ba59e000 r--p 00002000 103:06 4505706                   /home/zatra/school/sistemas/laboratorio/EjercicioLaboratorio28Octubre/temp_memoria
+57b4ba59e000-57b4ba59f000 r--p 00002000 103:06 4505706                   /home/zatra/school/sistemas/laboratorio/EjercicioLaboratorio28Octubre/temp_memoria
+57b4ba59f000-57b4ba5a0000 rw-p 00003000 103:06 4505706                   /home/zatra/school/sistemas/laboratorio/EjercicioLaboratorio28Octubre/temp_memoria
+57b4e897b000-57b4e899e000 rw-p 00000000 00:00 0                          [heap]
+7f2d70a00000-7f2d70a24000 r--p 00000000 103:05 2756002                   /usr/lib/libc.so.6
+7f2d70a24000-7f2d70b96000 r-xp 00024000 103:05 2756002                   /usr/lib/libc.so.6
+7f2d70b96000-7f2d70c05000 r--p 00196000 103:05 2756002                   /usr/lib/libc.so.6
+7f2d70c05000-7f2d70c09000 r--p 00204000 103:05 2756002                   /usr/lib/libc.so.6
+7f2d70c09000-7f2d70c0b000 rw-p 00208000 103:05 2756002                   /usr/lib/libc.so.6
+7f2d70c0b000-7f2d70c13000 rw-p 00000000 00:00 0 
+7f2d70c92000-7f2d70c97000 rw-p 00000000 00:00 0 
+7f2d70cdb000-7f2d70cdc000 rw-p 00000000 00:00 0 
+7f2d70cdc000-7f2d70ce0000 r--p 00000000 00:00 0                          [vvar]
+7f2d70ce0000-7f2d70ce2000 r-xp 00000000 00:00 0                          [vdso]
+7f2d70ce2000-7f2d70ce3000 r--p 00000000 103:05 2755957                   /usr/lib/ld-linux-x86-64.so.2
+7f2d70ce3000-7f2d70d0d000 r-xp 00001000 103:05 2755957                   /usr/lib/ld-linux-x86-64.so.2
+7f2d70d0d000-7f2d70d1b000 r--p 0002b000 103:05 2755957                   /usr/lib/ld-linux-x86-64.so.2
+7f2d70d1b000-7f2d70d1d000 r--p 00039000 103:05 2755957                   /usr/lib/ld-linux-x86-64.so.2
+7f2d70d1d000-7f2d70d1e000 rw-p 0003b000 103:05 2755957                   /usr/lib/ld-linux-x86-64.so.2
+7f2d70d1e000-7f2d70d1f000 rw-p 00000000 00:00 0 
+7fff3940a000-7fff3942c000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
